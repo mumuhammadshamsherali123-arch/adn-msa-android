@@ -33,6 +33,9 @@ class MainActivity : AppCompatActivity() {
     private val home = "https://mumuhammadshamsherali123-arch.github.io/adn-msa/"
     private val allowed = setOf(
         "mumuhammadshamsherali123-arch.github.io",
+        "adn-msa-api.onrender.com",
+        "accounts.google.com",
+        "facebook.com",
         "ssa-chat-api.onrender.com",
         "sf-noor-meet-api.onrender.com",
         "8x8.vc"
